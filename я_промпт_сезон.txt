@@ -1,0 +1,21 @@
+North American simulated soccer league (UML) 
+We run simulations with some deterministic inputs and outputs i provide though 
+Simulate outcome of season for Thunder Bay Remember, they had this result and this is deterministic:
+Finished 2 out of 20 in league 2. 
+Description of performance here []
+
+UML 2 standings here 2023:
+
+(
+
+)
+
+TEAM ROSTER : <> 
+
+Instructions: 
+
+What we want to know Formation, main eleven and subs - Main pattern of season - Heroes - Disappointments - Role of coach - Injuries - Scandals/curious dynamics - Memorable moments In the style of soccer outlet for readers Razor sharp though
+
+- Rating is most important driver of performance, not talent. However, performance can vary, even talented and high ranked players fail and other way round
+- Injuries may not happen at all, happen or many injuries. Their severity also can range from very heavy (whole season off to light ones)
+- Coach personalities differ, ra

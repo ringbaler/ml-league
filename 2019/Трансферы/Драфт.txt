@@ -1,0 +1,43 @@
+Name	Surname	Age	School		Contract		Talent	Position	
+Herren	Hubert	21	Columbus Unv	контракт до	9	LB	8. Денвер 
+Rice	Nebel	17	Louisiana		контракт до	9	DMF	16. Сан Франциско 
+Vince	Roldan	21	Boston		контракт до	8	CMF	11. Торонто 
+Adam	Howard	21	Sacramento	контракт до	8	LB	1. Новый Орлеан
+Tony	David	18	Memphis		контракт до	8	RB	5. Финикс
+Kurt	Busano	18	Cleveland		контракт до	8	GK	13. Балтимор 
+Frankie	Freeman	18	N. Carolina Unv	контракт до	8	RB	2. Сан Диего
+Russell	Lagadon	20	San Antonio	контракт до	7	CMF	20. Сан Антонио
+Angelo	Nicolas	20	Calgary		контракт до	7	CB	19. Окленд
+Jake	Thompson	19	Maryland Unv	контракт до	7	RB	3. Нью Йорк
+Antonio	Perro	21	Minesotta Unv	контракт до	7	AMF	12. Орландо 4
+Ron	Chung	21	Dallas Unv		контракт до	6	LWF	14. Индиана 
+Carson	Austin	18	Nashville		контракт до	6	CMF	17. Лос Анджелес 
+Jason	Dietrich	17	California Unv	контракт до	6	LWF	7. Майами 
+Roger	Ott	20	Maryland Unv	контракт до	6	SS	6. Бостон
+Randy	Henricks	18	Miami		контракт до	6	GK	18. Атланта
+Brandon	Domingo	17	Minesotta		контракт до	5	AMF	4. Даллас
+Samuel	Salazar	18	Washington Unv	контракт до	5	LWF	10. Нэшвилл 
+Mark	Pullman	20	Indiana		контракт до	5	RMF	15. Портленд 
+Ricky	Muma	17	N. Carolina Unv	контракт до	4	CF	9. Сан Хосе
+James	Tingle	17	Oregon Unv	контракт до	4	CMF	16. Вашингтон Джэкелс 44
+Kory	Anaya	19	Pittsburgh		контракт до	4	RWF	18. Ларедо
+Darius	Mallari	19	SLS		контракт до	4	GK	7. Кливленд 59
+Gary	Pullin	17	Los Angeles	контракт до	4	CMF	1. Калгари
+Jason	Philips	18	Laredo		контракт до	3	CF	4. Небраска 63
+Scott	Gianfermi	21	Dallas		контракт до	3	CF	15. Сент-Луис 47
+Michael	Bernales	18	Oregon Unv	контракт до	3	RWF	14. Тампа 50
+Jared	Hendley	19	Stockton		контракт до	3	CF	8. Чикаго 58
+Foster	Cook	21	Memphis		контракт до	3	RWF	5. Милуоки 63
+John	Vardy	21	Indiana		контракт до	3	RMF	13. Филадельфия 50
+Lewis	Hornback	18	Detroit		контракт до	2	CB	19. Северная Каролина
+Ronald	Anselmo	21	Pittsburgh Unv	контракт до	2	LB	20. Нью Мехико
+Jack	Dale	18	Pittsburgh Unv	контракт до	2	LB	3. Детройт
+Fabian	Meza	19	Oregon Unv	контракт до	2	AMF	11. Баффало 51
+Moses	Giray	18	Atlanta		контракт до	2	CMF	17. Остин
+Leo	Chase	17	San Antonio	контракт до	2	GK	9. Сиэттл 56
+Joe	Pecar	19	Arizona Unv	контракт до	2	LWF	12. Тандер Бей 51
+Kyle	Frias	20	Pittsburg		контракт до	1	CF	2. Питтсбург
+Alex	Hawkins	21	Tampa		контракт до	1	CMF	10. Оклахома 53
+Peter	Inosa	19	Trenton		контракт до	1	CB	6. Сакраменто 61
+
+

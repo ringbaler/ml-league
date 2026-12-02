@@ -1,0 +1,78 @@
+ML-1
+
+1	Milwaukee
+2	Denver
+3	San Jose
+4	Orlando
+5	New Orleans
+6	Dallas
+7	NYM
+8	Detroit
+9	Miami
+10	Los Angeles
+11	Phoenix
+12	Boston
+13	San Francisco
+14	Nebraska
+15	Atlanta
+16	San Diego
+17	San Antonio
+18	Thundery Bay
+19	Seattle
+20	Toronto
+
+
+ML-2
+
+
+1	Indiana
+2	Oakland
+3	Kansas City
+4	Portland
+5	Nashville
+6	Houston
+7	Austin
+8	Colorado
+9	Buffalo
+10	Baltimore
+11	Quebec
+12	Sacramento
+13	Chicago
+14	Chattanooga
+15	North Carolina
+16	Pittsburgh
+17	Louisiana
+18	Minnesota (R)
+19	LA Sunset
+20	Saint-Louis
+
+ML-3
+
+
+1	Laredo
+2	Cleveland
+3	New Mexico
+4	Columbus
+5	Boise
+6	Vancouver
+7	Stockton
+8	Hamilton
+9	Calgary
+10	Jacksonville
+11	Salt-Lake-City
+12	Saint-Paul
+13	New England
+14	Salem
+15	Philadelphia
+16	Tampa
+17	Riverside
+18	Miami Blast
+19	Toledo
+20	Memphis
+
+ML-4
+
+1	Washington-Jackals
+2	Washington (U)
+3	Boston Marauders
+4	Hampton

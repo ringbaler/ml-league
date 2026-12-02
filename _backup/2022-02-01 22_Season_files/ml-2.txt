@@ -1,0 +1,25 @@
+1	Seattle
+2	San Antonio
+3	Chicago
+_
+4	New Mexico
+_
+5	Hampton
+6	Cleveland
+7	Philadelphia
+8	Sacramento
+9	Washington (J)
+10	Louisiana
+11	Kansas City
+12	Portland
+13	North Carolina
+14	Laredo
+15	Buffalo
+16	Atlanta
+_
+17	Thunder Bay
+_
+18	Austin
+19	Salem
+20	Houston
+

@@ -1,0 +1,85 @@
+ML-1
+
+1	Denver
+2	Phoenix
+3	New Orleans
+4	Miami
+5	NYM
+6	San Diego
+7	Orlando
+8	Los Angeles
+9	Detroit
+10	San Jose
+11	Nebraska
+12	Dallas
+13	Milwaukee
+14	San Francisco
+15	Boston
+16	Indiana
+
+17	Oakland
+
+18	Portland
+19	Atlanta
+20	Kansas City
+
+ML-2
+
+
+1 Baltimore
+2 Nashville
+3 Toronto
+_
+4	Chicago
+_
+5	Thundery Bay
+6	North Carolina
+7	Sacramento
+8	Houston
+9	Austin
+10	San Antonio
+11	New Mexico
+12	Louisiana
+13	Laredo
+14	Seattle
+15	Buffalo
+16	Cleveland
+17		Colorado
+18		Pittsburgh
+19		Chattanooga
+20		Quebec
+
+ML-3
+
+
+1	Philadelphia
+2	Salem
+3	Washington-Jackals
+4	Hampton
+5		Salt-Lake-City
+6		Jacksonville
+7		Hamilton
+8		Calgary
+9		Saint-Paul
+10		Saint-Louis
+11		Stockton
+12		Tampa
+13		Minnesota (R)
+14		Washington (U)
+15		Boise
+16		Columbus
+17. LA Sunset
+18. Vancouver
+19. New England
+20. Boston Marauders
+
+ML-4
+
+1		New Jersey (C)
+2		C-Spirit
+3		Oklahoma
+4		Pennsylvania
+
+
+
+New Jersey 2-2 Boston Marauders 3-1
