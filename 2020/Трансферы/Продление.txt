@@ -1,0 +1,721 @@
+ПРОДЛИЛИ
+
+Балтимор
+
+2. chris MILES	2022
+7. paul MEYDENS	2023
+9. clayton VILORIO	2023
+7. eduardo REJA	2022
+1. danny WRIGHT	2023
+13. jimmy TATAR	2024
+14. chris VERDELL 	2021
+15. керкау		2023
+
+Бостон
+
+6. tom THORN	2022
+7. roger MILLER	2023
+13 enner GUERRON (ECU)	2021
+3. luis BELLATIN (PER)	2022
+7. robert WELTY 	2024
+7. mike TRONCONI	2024
+4. jamie LARA	2021
+12. alejandro GOMEZ (SAL)	2022
+
+Даллас
+
+1. al JACKMAN	2022
+6. dennis WILLIAMSON	2022
+3. derick PAYANO	2021
+2. mario MARTINEZ	2021
+3. max BONANNO (ARG)	2022
+3. ariel TABAREZ (URU)	2024
+
+Денвер
+
+Миллс		2023
+Хан		2021
+Мулейро		2022
+Бизеньи		2023
+Вигон		2022
+
+Индиана
+
+3.roger FLETCHER	2021
+8. ron CHUNG 	2023
+4. kent COLLINS	2023
+1. broderick ADAMSKI	2022
+5. robert ADLER	2023
+11. johnny RYAN	2021
+3. jimmy GREENWOOD	2024
+
+ЛА
+
+11. bob BERGMAN	2023
+1. thomas CURTIS	2024
+1. boubacar SYLLA (GUI)	2021
+2. phil O'BRIEN	2024
+5. carson AUSTIN	2021
+
+Майами
+
+4. ante BIBEROVIC (GER)	2022
+9. mattia CONFALONIERI (ITA)	2023
+13. nick JEWETT	2022
+10. jason DIETRICH	2022
+
+Милуоки
+
+13. foster COOK	2024
+1. roger ATKINS	2022
+7. christian AROCHE (GUA)	2024
+4. kevin HERZOG	2022
+3. tim CARVEY	2021
+3. marv KOY	2023
+2. terry ROSE	2022
+2. michael JOHNSON	2024
+
+Новый Орлеан
+
+8. ivan MARANGO	6	2022
+3. dawid KOSMEDA (POL)	5	2021
+8. mehmet ARDAN 	3	2022
+6. jay MCGILL	3	2024
+8. HUGO santos (BRA)	2	2021
+7. gary GARDEN	2	2023
+
+Нью Йорк
+
+1. dwight HUMBLE	2022
+3. thomas CLEMMENSEN 	2024
+3. tim YAZO	2024
+
+Нэшвилл
+
+2. toru TAKAI 	2022
+3. george GURVIC	2023
+4. jacob ROSS	2023
+11. sam BARNES	2021
+4. rafael BARBOSA 	2024
+9. randy MAUER	2023
+
+Орландо
+
+4. anibal FERNANDEZ (ARG)	2022
+2. pablo TOLEDANO (MEX)	2021
+4. jim WISHBURN	2022
+8. godfried BALAZS	2021
+3. dave CHEN	2023
+Брюнетт 2021
+
+Сан Антонио
+
+4. manuel CORONA	2023
+3. alan WEIN	2024
+2. rich FREELAND	2022
+14. hamidreza YAZDANI	2024
+13. richard CARR	2022
+1. jimmy BRUNELL	2021
+
+СД
+
+6. robert KARNES	2024
+2. gregory DAVIES 	2024
+11. frankie FREEMAN	2024
+1. cliff ELLAND	2021
+8. rick LOPAT	2021
+1. ime AKALA (NIG)	2022
+4. asael CUEVAS	2023
+10. marcel HUGHES	2024
+7. jose GUZMAN	2023
+1. eddy BURTON	2021
+4. cesar FLORES (HON)	2021
+
+СФ
+
+3. kamil CAMARA (GUI)	2023
+3. roy RIDGE	2023
+3. rice NEBEL	2024
+3. fabian RICKETTS	2022
+7. julien HOCKNELL	2023
+3. gary POOLER	2023
+3. bryan JOHNSON 	2021
+
+СХ
+
+9. elias FUENTES	2023
+2. adrian marcelo BAIANO (BRA)	2021
+8. jack SIMONE	2021
+
+Сиэттл
+
+3. eric BABANIN	2023
+4. ron CARDRICHE	2022
+6. scott FOSS	2021
+
+Торонто
+
+2. john PRUCNAL	2021
+1. ryan GODARD (CAN)	2021
+5. chuck FRANCO	2023
+
+Финикс
+
+7. nick HAWPIE 	2022
+6. mike KARDOSH	2024
+5. terry MCCANTS	2022
+2. jos STEGEMANN	2022
+3. paul ALISIC	2021
+1. vic BENTLEY	2024
+1. FERNANDEZ	2023
+
+Чикаго
+
+1. jason KLETZMAN	2024
+1. ryan MCCARVER 	2021
+5. emircan LIBANI	2024
+4. david HELLMAN (CAN)	2023
+1. stan THOMPSON	2023
+9. adam RAJAN	2024
+3. robbie CREED	2024
+8. derek FAHR	2023
+2. clory HARTLEY (CAN)	2022
+
+Портленд
+
+
+5. joe VASILOPOULOS	2021
+1. tyler SHOULDERS	2022
+
+Кливленд
+
+PL	PRODLIL_DO
+5. donnie VICTORINO	2022
+8. ahmad HAMMIR	2024
+10. robby UHRMAN	2023
+7. pat RUSH	2023
+1. phil MITCHELL	2023
+6. miguel LAPORTE (ECU)	2022
+1. andy MARTINEZ	2022
+8. джим САЛЬВАТОРЕ	2021
+2. jamie GREER	2021
+
+Филадельфия
+
+
+PL	PRODLIL_DO
+5. matt GORMLEY	2024
+11. vince KNOX	2022
+9. eric JOHANSSON	2023
+3. james DESER	2023
+12. tom GIANSANTI 	2024
+1. bostian PAGAN (SLV)	2022
+
+Питтсбург
+
+
+PL	PRODLIL_DO
+4. tanner SIKURA	2023
+7. kojo KAPEKAWA (GHA)	2024
+5. pat WHITE-HUND	2024
+9. dan OGBOMO	2022
+2. trevor ROBBIE	2024
+
+Луизиана
+
+PL	PRODLIL_DO
+6. ruben WINCHESTER	2022
+1. jacob DOYLE	2023
+7. ТАКИ	2021
+
+Ларедо
+
+PL	PRODLIL_DO
+3. john PROFITA	2024
+1. sol WALTERS	2023
+8. jordan ROLAND	2021
+1. xabier BELLAVISTA (MEX)	2022
+
+Атланта
+
+7. siva HARSHVARDHAN	2023
+3. paul DEARING	2021
+9. sammy STERN	2024
+2. randy HENRICKS 	2024
+1. salvador ZONGO (BFS)	2024
+7. john LUCAS	2022
+
+
+Баффало
+
+	PRODLIL_DO
+4. john HOGG	2022
+5. fabian MEZA	2021
+6. alberto REJA 	2022
+4. james ALBERT (CAN)	2023
+7. paul WAGNER	2022
+
+Детройт
+
+
+PL	PRODLIL_DO
+8. canon HAMILTON	2021
+3. paul RAFFO	2021
+1. andrew CHARRO	2024
+5. robert CLAVIN	2021
+
+Джэкелс
+
+
+7. chris DEE	2021
+5. james TINGLE	2021
+3. benny CALLISON	2024
+3. andy BECK	2023
+9. eddy BOND	2022
+
+Калгари
+
+7. graham LEMNA 	2021
+7. felix MATRO	2024
+7. dan DANIC	2024
+6. fred BRAAMS (CAN)	2023
+2. франсиско РАМИРЕС	2023
+5. ward CAMPANER	2024
+
+Канзас-Сити
+
+
+PL	PRODLIL_DO
+6. robert LUNSFORD	2023
+1. beals HOUTMAN	2024
+4. ed PEACE	2022
+4. brad OLEAS	2021
+3. chris LYNCH	2024
+2. richard BRANDON	2021
+
+Квебек
+
+PL	PRODLIL_DO
+5. stephen BEAUVAIS (CAN)	2021
+3. jayrold VILLANUEVA (CAN)	2023
+3. francois PLOURDE (CAN)	2023
+2. mike SELLHEIM	2022
+
+Сакраменто
+
+PL	PRODLIL_DO
+1. photos KONSTANTINOU (CYP)	2022
+1. derrick VAN LIER	2023
+7. jacob VALDEZ	2023
+5. alex LANDYUT	2022
+3. doug MAZZARI	2023
+1. gibson BIEN	2023
+
+Тампа
+
+
+PL	PRODLIL_DO
+2. kendrick CAMERON	2023
+9. jason GRIFFIN	2021
+1. ward MONDRAGON	2021
+2. alton THOMMES	2022
+5. john CARMES	2023
+4. lawrence HAIER	2024
+4. bobby BERKOVICH	2021
+
+Северная Каролина
+
+PL	PRODLIL_DO
+3. stephen MONTGOMERY	2021
+2. greg LYMAN	2023
+1. braulio SCARA	2021
+
+Тандер Бей
+
+1. arthur ONGARO (CAN)	2023
+5. nick CHAPLIN	2023
+3. max DAVIS	2024
+7. john CAMERINI	2024
+2. sergio ROBLES	2021
+
+Сент-Луис
+
+PL	PRODLIL_DO
+4. scott GIANFERMI	2022
+4. mario BALDI	2022
+2. ettore GUDINO	2021
+11 jan CRONIN	2022
+
+Небраска
+
+
+PL	PRODLIL_DO
+2. chris TALLY	2023
+7. malcolm CHESTER	2023
+1. alex ROLF	2023
+2. sammy LAWRENCE	2022
+Уиндзор 2023
+
+Нью Мехико
+
+PL	PRODLIL_DO
+8. ahmed WADUD	2024
+2. eric MEDNEZ	2021
+10. eric NAJJARIAN	2022
+9. david CASTILLO	2023
+2. brian HOLLIS	2022
+1. colin NIELSEN	2021
+8. jay DRANZATOVIC	2020
+1. mick ALBRECHT	2024
+
+Хемптон
+
+
+PL	PRODLIL_DO
+11. alex JODIE	2021
+10. austin HERREROS	2022
+8. sam JACKSON	2023
+7. hafez AIDANI	2023
+2. joe MIDDLEBROUK	2023
+Поплухар 2022
+
+Остин
+
+
+PL	PRODLIL_DO
+9. murphy SZARVAS	2024
+4. earnest FEINBERG	2023
+9. роб КРОСБИ (CAN)	2021
+8. luke CLEMENT	2024
+2. mike HOSEA	2021
+
+Оклахома
+
+PL	PRODLIL_DO
+5. alex HAWKINS	2023
+1. william HAMILTON (ENG)	2023
+3. bjorn TVEITA (NOR)	2023
+7. dave ROKLY	2023
+4. clarence THOMAS 	2024
+
+Окленд
+
+PL	PRODLIL_DO
+2. tommy JARRET	2024
+4. eric WYNGAARD (CAN)	2023
+10. david VAN DYK	2021
+8. bryan ROSIE	2024
+10. RENATO sena (BRA)	2023
+2. aaron DAVIES	2024
+
+НЕ ПРОДЛИЛИ
+
+Балтимор
+
+5. jeff MILLER
+10. greg MCTURNER
+2. cameron BENTLEY (CAN)
+8. kevin QUERKAU (CAN)
+11. lucas SLOTSVICK
+
+Бостон
+
+5. andrea CASARINI (ITA)	
+4. vincent FORTIN (CAN)	
+3. jae-an CHOI (KOR)	
+4. dwight LART
+3. folke FRIGGE (SWE)	
+
+
+Даллас
+
+Аллен
+Дёзо
+Янг
+Ч. Моррис
+Морис
+Деллоро
+
+Денвер
+
+5. carl WATT (ENG)
+2. henry HART (CAN)
+
+Индиана
+
+6. tony FUMAGALLI
+6. randy MADSON
+6. edwin SHEPPARD
+10. piter WILBUR
+
+ЛА
+
+2. paulo CORTES (CHI)
+7. jason VOSPER
+4. leo BENITEZ (ARG)
+8. bryan ESPINOZA (COS)
+
+Майами
+
+3. rick MOKRAS
+2. max PETERSON (CAN)
+2. alan MIZERA
+12. phil GILLENSON
+
+Милуоки
+
+8. facundo VEGA (ARG)
+12. nizar UDDIN 
+1. frank BARRET
+6. joe MCINTYRE
+3. kenny TELEDA
+1. ruben MATTEO
+4. ali amin MALIK
+8. jake TARNOW
+
+Новый орлеан
+
+4. bryan ASHAM
+4. daniele PINANA
+
+Нью Йорк
+
+4. dave FRANZEN
+10. gabriel SERVIO (ARG)
+1. emmanuel FAVELA (MEX)
+5. patrick QUARTY (GHA)
+3. maximillian JUNG (GER)
+
+Нэшвилл
+
+1. simon LUCIER (CAN)
+3. felix DRONKE
+6. wilson TURNER
+
+Орландо
+
+3. bilal HAKEEM
+11. chris MAUREL
+1. peter MOSS
+3. malik FOFANA (FRA)
+10. antonio PERRO
+1. hisashi KATAOKA (JAP)
+8. manuel GRECO (MEX)
+1. nick STILLER 
+1. miguel maria GARCIA (MEX)
+9. tom BRUNETT 
+
+СД
+
+9. luis GILIANI
+8. taylor FLUHR
+6. jason ROCKWELL (CAN)
+2. jeroen SMITS (BEL)
+2. bryan JEFFERSON
+10. jorge manu ALVAREZ (MEX)
+
+СФ
+
+9. craig BOUSFIELD
+1. chris ADAMS
+4. mark SIVONEN
+
+СХ
+
+5. jim FAULK (CAN)	
+3. johnny LEWIS
+2. travis DUNNANT	
+1. KIM hyun-seok (KOR)	
+
+Сиэттл
+
+2. emircan BAYGUL (TUR)
+2. roman BERTRAN
+
+Торонто
+
+3. david MONTEIRO
+2. theo MILNER
+
+
+Финикс
+
+6. jacob BROWN
+4. scott LOCOCO
+4. mike MADDEN
+1. james RIZITELLO
+6. jake HOWIE
+5. eric CORNEL
+
+Чикаго
+
+5. john MEDINA
+8. kirk GAYLORD
+2. john ANASTASIS
+4. jared HENDLEY
+
+Атланта
+
+8. leo DIGIACOMO
+6. albert ROGERS
+2. marius COULIBALY (COT)
+5. billy STRAUB 
+1. paul BELO
+7. diego DILL
+
+
+Баффало
+5. david manuel DIAZ (SPA)	
+3. artur EDDAHRI	
+1. daryl VANDERSLOOT	
+3. sid ORTIZ	
+
+Детройт
+
+1. dean BOYNE	
+1. alex ELBERT	
+4. mike TANG	
+4. bobo KRYS 	
+8. daniel GONZALEZ	
+
+Джэкелс
+
+5. chris MANNING	
+1. nathan PHELPS	
+4. zach STEIN	
+
+Калгари
+
+6. phil MCCARTHY		
+
+Канзас-Сити
+
+1. amir SAQAR (JOR)	
+2. leo HARINI	
+8. kyle SHORT	
+9. edwin MESMER	
+3. robert BAILEY	
+
+Квебек
+
+8. chris DRAPER 	
+
+
+Кливленд
+
+7. dave BELISLIE	
+5. darius MALLARI	
+9. clark BULLARD	
+
+
+Ларедо
+
+1. freddy OTTO	
+3. sean WARREN	
+13. jason TSAI 	
+
+Луизиана
+
+8. jorge TAKI	
+6. larry EVANS	
+2. walter NUGENT	
+
+Небраска
+
+4. isaiah MORA	
+2. jose SEDILLO (MEX)	
+9. jim GILLESPIE	
+7. rick SANE	
+5. jamie YELLOW	
+4. chris MITA	
+3. kadir GELICI (GER)	
+
+Нью Мехико
+
+7. ronald ANSELMO	
+1. orson REDD	
+
+Оклахома
+
+2. chuck RONEBERG	
+1. felix VALERO	
+1. casey COOKE	
+
+Окленд
+
+11. evan DRAPKIN	
+7. ryan FIRENZA	
+6. asger LUNDBERG (DEN)	
+2. filipp ANDRADE	
+1. wayne MYERS	
+
+
+Портленд
+
+PL	PRODLIL_DO
+6. sven WILKIE	
+
+Сакраменто
+
+7. alan ERDMAN	
+4. richard ALI (CAM)	
+4. charles KALE (COT)	
+1. andy DECLOE	
+6. kjell KENNY	
+
+Северная Каролина
+
+5. eric TURETSKY	
+9. baptiste MOURLAM (CAN)	
+
+Тандер Бей
+
+3. jim WILSON	
+6. brent SMITH	
+
+Филадельфия
+
+3. larry KELLY	
+1. ahmed SHOKRI (EGY)	
+4. ramiro CAFERRATA (ARG)	
+10. benjamin BECERRA (CAN)	
+
+Хемптон
+
+4. arthur SOUZA	
+9. james MCDONALD	
+7. owen BRUNNER	
+
+Питтсбург
+
+5. logan DUBON	
+4. juan MARTINEZ (MEX)	
+1. kim GRUNFELD	
+1. eric BRANDON	
+
+Сент-Луис
+
+5. tsvetan BRATOEV (BUL)	
+9. wayne BROWN	
+
+Остин
+
+6. said DEFALI	
+3. rick GLENSTEEN	
+3. chris ROWLANDS (AST)	
+1. jim GARDNER	
+
+
+Тампа
+
+3. karim ABEID 	
+1. ervin KROSS	
+5. alex WATKINS	
+1. craig TERRY	
+4. ashley GOREY	
+1. richar RAIMES (CAN)	
+1. rodrigo MELLONE (PAR)	
+
+
+
+

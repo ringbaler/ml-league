@@ -1,0 +1,39 @@
+sananton	65.452
+
+indiana	64.476
+
+buffalo	62.708
+
+philly	60.783
+
+sacramento	60.333
+
+baltimore	58
+
+kansas	56.05
+
+nebraska	55.217
+
+columbus	54.979
+
+calgary	54.917
+
+chicago	54.875
+
+nys	54.228
+pitts	54.109
+
+
+washington	50.183
+
+oakland	54.095
+
+sls	53.5
+
+cleveland	53.476
+montreal	50.75
+
+
+nengland	43.667
+
+colorado	43.524

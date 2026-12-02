@@ -1,0 +1,35 @@
+dallas	77.048
+toronto	66.971
+
+milwakee	63.754
+philly	60.727
+
+indiana	60.719
+
+nebraska	57.682
+
+columbus	56.348
+
+calgary	56.246
+oakland	55.619
+
+washington	55.286
+
+pitts	53.681
+
+baltimore	54.333
+
+nys	52.97
+
+tampa	50.571
+
+oklahoma	49.97
+
+cleveland	49.455
+montreal	48.609
+
+chicago	46.429
+
+nengland	41.8
+
+trenton	40.571

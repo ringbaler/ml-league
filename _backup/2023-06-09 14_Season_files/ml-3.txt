@@ -1,0 +1,22 @@
+1		Salem
+2		Washington-Jackals
+3		Hampton
+4		Philadelphia
+5		Salt-Lake-City
+6		Jacksonville
+7		Hamilton
+8		Calgary
+9		Saint-Paul
+10		Saint-Louis
+11		Stockton
+12		Tampa
+13		Minnesota (R)
+14		Washington (U)
+15		Boise
+16		Columbus
+17		New Jersey (C)
+18		LA Sunset
+19		Vancouver
+20		New England
+
+
