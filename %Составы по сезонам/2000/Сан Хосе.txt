@@ -1,0 +1,42 @@
+2. miguel CHAVEZ (MEX)		1981 года (-)				контракт до хххх (7) - CB	
+3. greg DAWSON				1973 year (Новый Орлеан 2000)		контракт до xxxx (7) - CB	
+4. thorsten GRAVESEN (DAN)		1970 years (San Jose 2001)		контракт до хххх	(4) - LB
+
+1. jason FLYKER 				1976 year (Орландо 2000)			контракт до xxxx (10) - CF
+2. mike BAILEY				1981 лет (ЛА 2000)				контракт до хххх (6) - CF
+1. chris LEONE			1974 years (-)		контракт до хххх (8) - SS
+
+
+
+gk
+
+1 flaherty
+
+def
+
+1 chavez - cb
+2 dawson - cb
+3 bodger - lb 
+4 valenzuela (chile) - rb
+5 franklin - rb
+6 baron - lb
+7 komarski
+8 gravesen (den) - lb
+
+mf
+
+1 doherty - dmf
+2 simons - dmf
+3 flanders - cmf
+4 ingesson - amf
+5 sonetti - lmf
+6 sakaguchi - rmf
+7 washington - rmf
+8 thompson - lmf
+
+fw
+
+1 flyker 
+2 leone 
+3 bailey 
+4 salami (nigeria)

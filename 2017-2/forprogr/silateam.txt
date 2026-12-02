@@ -1,0 +1,33 @@
+atlanta	71.524
+
+buffalo	64.458
+
+dallas	72.015
+
+denver	81.457
+
+indiana	67.045
+
+losangeles	84.512
+
+miami	88.812
+
+milwakee	65.522
+
+nashville	63.406
+
+noc	75.848
+
+orlando	85.7
+
+nym	82.476
+
+phoenix	69.92
+
+portland	78.152
+sd	74.19
+
+sf	70.043
+sj	88.017
+
+toronto	62.227

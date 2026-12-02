@@ -1,0 +1,35 @@
+boston	68.879
+toronto	64.55
+
+philly	64.087
+
+kansas	64.076
+
+indiana	63.833
+
+nebraska	59.087
+columbus	58.621
+
+oakland	58.318
+
+buffalo	57.483
+
+baltimore	56.067
+
+nys	55.983
+
+seattle	54.667
+
+chicago	54.143
+
+pitts	53.952
+
+calgary	53.867
+montreal	52.32
+
+oklahoma	51.667
+
+cleveland	50.381
+vancouver	47.714
+
+quebec	37.509
