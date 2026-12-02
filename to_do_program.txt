@@ -1,6 +1,0 @@
-
-1. Backup should be done for all leagues, not one
-
-2. Players should enter teams from transfers not so stupidly using 'CMF', create [GK, CB, LB, RB, ..., CF] predefined order
-
-3. Career saver every season
