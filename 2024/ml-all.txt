@@ -17,7 +17,7 @@ ML-1
 15	Atlanta
 16	San Diego
 17	San Antonio
-18	Thundery Bay
+18	Thunder Bay
 19	Seattle
 20	Toronto
 
