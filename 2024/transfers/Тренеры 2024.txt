@@ -1,0 +1,102 @@
+Подписаны (кубик ТРЕН: 0-1 свободный, 2 из другого клуба, 3 свой, 4 иностранец)
+
+ML-1
+Ekwall T	San Diego	[4] иностранец: Torbjorn Ekwall, Sweden
+Baldwin L	San Francisco	[1] свободный
+Carillo R	Dallas	[1] свободный
+Tadger T	New Orleans	[1] свободный
+Vandergriff C	Los Angeles	[3] из штаба клуба
+Costa A	Atlanta	[2] из Indiana
+
+ML-2
+Kuykendall D	Indiana	[3] из штаба клуба
+Oyelaran G	Louisiana	[3] из штаба клуба
+Wide J	Colorado	[1] свободный
+Thompson P	LA Sunset	[2] из Hamilton
+Mendez S	Portland	[2] из Boise
+Veldam	Sacramento	[1] свободный
+Stroupe N	Houston	[3] из штаба клуба
+Lafond R	Quebec	[2] из Columbus
+Pennebaker R	Pittsburgh	[3] из штаба клуба
+Collins	Buffalo	[1] свободный
+Hartwig A	Kansas City	[1] свободный
+
+ML-3
+Calzini G	Miami Blast	[0] свободный
+Soto E	Columbus	[0] свободный
+Armstrong B	New Mexico	[0] свободный
+Hollingshead W	Boise	[3] из штаба клуба
+Verhaegen J	Salem	[4] иностранец: Joris Verhaegen, Belgium
+Gorzelak W	Toledo	[4] иностранец: Wieslaw Gorzelak, Poland
+Harter	Hamilton	[1] свободный
+Zubeldiaga H	Vancouver	[4] иностранец: Horacio Zubeldiaga, Argentina
+Jules D	Jacksonville	[0] свободный
+Stojkanovic M	Memphis	[4] иностранец: Mladen Stojkanovic, Serbia
+Lincoln	Riverside	[1] свободный
+Fisher	Cleveland	[0] свободный
+Stable	New England	[1] свободный
+
+Продлены / остаются
+
+Garreth E	Milwaukee
+Turpin U	Boston
+Stewart M	NYM
+Lavall M	Denver
+Maneiro J	Phoenix
+Hermansson G	San Jose
+Jacobs K	Nebraska
+Henderson F	Toronto
+Young C	Orlando
+Kasher F	San Antonio
+Brown T	Miami
+McLean B	Seattle
+Carrera V	Detroit
+Bouchard A	Thunder Bay
+Valdivielso V	North Carolina
+Garcia J	Oakland
+Di Florio P	Chattanooga
+Boyle V	Minnesota (R)
+Lanz S	Austin
+Thomas	Nashville
+McQueen L	Baltimore
+Eastmonde E	Chicago
+Newburn A	Saint-Louis
+Haley J	Stockton
+Harrier J	Philadelphia
+Losapio N	Calgary
+Bueno P	Tampa
+Stohr D	Salt-Lake-City
+Gill E	Laredo
+Mersut P	Saint-Paul
+
+Уволены / ушли
+
+Carillo R	New Orleans	(нашёл другой клуб)
+Noth E	Dallas
+Forrester S	Los Angeles
+Draper	San Francisco
+Matthews J	Atlanta
+Ladd E	San Diego
+Galindo M	Kansas City
+Jules D	Portland	(нашёл другой клуб)
+Hernandez R	Houston
+Davis T	Colorado
+Thornton D	Buffalo
+Gillet O	Quebec
+Wide J	Sacramento	(нашёл другой клуб)
+Hartwig A	Pittsburgh	(нашёл другой клуб)
+Tavares J	Louisiana
+Tadger T	Cleveland	(нашёл другой клуб)
+O'Brien	New Mexico
+Solenberger H	LA Sunset
+Baldwin L	Vancouver	(нашёл другой клуб)
+Causey A	Jacksonville
+Calzini G	New England	(нашёл другой клуб)
+Armstrong B	Salem	(нашёл другой клуб)
+
+Ушли на повышение
+
+Costa A	Indiana -> Atlanta
+Thompson P	Hamilton -> LA Sunset
+Mendez S	Boise -> Portland
+Lafond R	Columbus -> Quebec
